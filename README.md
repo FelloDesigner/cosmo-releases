@@ -1,2 +1,55 @@
-# cosmo-releases
-Cosmo Thumbnail Generator (CTG) — installers and updates
+# Cosmo Thumbnail Generator (CTG)
+
+Cosmo reads your video script, studies a reference YouTube thumbnail and your host photo, finds the best moments for a thumbnail, and generates 16:9 thumbnails in Google Flow or Magnific AI. Buddy, Cosmo's little AI agent, keeps you company while it works.
+
+This repository holds the **installers** only. Download the latest version from **[Releases](https://github.com/FelloDesigner/cosmo-releases/releases/latest)**.
+
+---
+
+## ⚠️ Important: use your own keys and accounts
+
+**You've to add your own Google AI Studio and Magnific AI API key into the App.**
+
+No keys or accounts come with Cosmo. Nothing from the developer's account is included in the app or in this repository.
+
+- **Google AI Studio (Gemini), free:** Cosmo uses Gemini to read your script, find the best moments, study the reference thumbnail and write the image prompts.
+  1. Go to https://aistudio.google.com/apikey and sign in with your Google account.
+  2. Click **Create API key** and copy it.
+  3. In Cosmo, open **Settings → Cosmo's brain – Gemini**, paste the key, then click **Test key** and **Apply / Save**.
+
+  Without a key, Cosmo falls back to a basic built-in word scanner.
+- **Google Flow, free with your Flow plan:** the first time you generate, Cosmo opens its own browser window. Sign in there with **your own** Google account. Cosmo remembers the sign-in on your PC.
+- **Magnific AI, uses your Magnific credits:** in ver.0.0.5, Magnific runs on magnific.com in **your own** signed-in account, so no API key is needed for it. Open **Settings → Magnific AI → Open Magnific & sign in** and sign in once. Generations spend **your** Magnific credits.
+
+Your keys and sign-ins are stored only on your own computer, in `%APPDATA%\Cosmo Thumbnail Generator\`. They are never uploaded anywhere.
+
+---
+
+## Installation (Windows 10 / 11, 64-bit)
+
+1. Open **[Releases](https://github.com/FelloDesigner/cosmo-releases/releases/latest)** and download **`Cosmo Thumbnail Generator Setup CTG ver.X.X.X.exe`**.
+2. Run the setup file. If Windows SmartScreen shows "Windows protected your PC", click **More info → Run anyway**. The app isn't code-signed yet.
+3. Follow the installer. It adds a Start-menu and desktop shortcut.
+4. Open **Cosmo Thumbnail Generator** and add your Gemini key in **Settings** (see above).
+5. **Google Chrome** (or Microsoft Edge) must be installed. Cosmo uses it for Google Flow and Magnific.
+
+**Updating:** install the new version over the old one. Your settings and sign-ins are kept. Starting with a later version, Cosmo will be able to update itself from this page.
+
+**Uninstalling:** Windows Settings → Apps → *Cosmo Thumbnail Generator* → Uninstall.
+
+---
+
+## How to use
+
+1. **Home:** add your **script** (TXT, DOCX, PDF), a **reference thumbnail** and a **host / subject photo**, then press **Generate Thumbnails**.
+2. Cosmo reads the script and studies the reference. You can watch it work in the **Ideation** tab.
+3. **Pick 1, 2 or 3 moments** and the image model (Google Flow or Magnific AI). Each moment gets 3 thumbnails, so you get 3, 6 or 9.
+4. **Results:** open, compare and download your thumbnails as PNG or JPG.
+
+## Versions
+
+| Version | Highlights |
+|---|---|
+| CTG ver.0.0.5 | Steps run strictly in order, 3 thumbnails per chosen moment, Flow (Nano Banana Pro / 3, 2K), Magnific (Nano Banana Pro / 3 / 2.1 / 2, Kling 4.0, 2K), Ideation tab, more fonts, animated backgrounds, window and card styles |
+
+For personal use. Generated images follow the terms of Google Flow and Magnific AI.
