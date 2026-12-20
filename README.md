@@ -37,6 +37,21 @@ Your keys and sign-ins are stored only on your own computer, in `%APPDATA%\Cosmo
 
 **Uninstalling:** Windows Settings → Apps → *Cosmo Thumbnail Generator* → Uninstall.
 
+## Installation (Mac)
+
+1. Check your Mac's chip: Apple menu  → **About This Mac**.
+   - **Chip: Apple M1 / M2 / M3 / M4** → download **`…mac-arm64.zip`**
+   - **Processor: Intel** → download **`…mac-x64.zip`**
+2. Double-click the zip to unzip it, then drag **Cosmo Thumbnail Generator** into **Applications**.
+3. Open it. The app isn't notarized by Apple yet, so the first time macOS says it can't verify the developer:
+   - **macOS 15 or newer:** click **Done**, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Cosmo Thumbnail Generator, then confirm.
+   - **Older macOS:** right-click (or Control-click) the app → **Open** → **Open**.
+4. If macOS says the app **"is damaged and can't be opened"**, open **Terminal**, paste this line and press Return, then open the app again:
+   ```
+   xattr -cr "/Applications/Cosmo Thumbnail Generator.app"
+   ```
+5. **Google Chrome** (or Microsoft Edge) must be installed. Add your Gemini key in **Settings** (see above).
+
 ---
 
 ## How to use
@@ -50,6 +65,6 @@ Your keys and sign-ins are stored only on your own computer, in `%APPDATA%\Cosmo
 
 | Version | Highlights |
 |---|---|
-| CTG ver.0.0.5 | Steps run strictly in order, 3 thumbnails per chosen moment, Flow (Nano Banana Pro / 3, 2K), Magnific (Nano Banana Pro / 3 / 2.1 / 2, Kling 4.0, 2K), Ideation tab, more fonts, animated backgrounds, window and card styles |
+| CTG ver.0.0.5 | Windows + Mac (Apple Silicon & Intel). Steps run strictly in order, 3 thumbnails per chosen moment, Flow (Nano Banana Pro / 3, 2K), Magnific (Nano Banana Pro / 3 / 2.1 / 2, Kling 4.0, 2K), Ideation tab, more fonts, animated backgrounds, window and card styles |
 
 For personal use. Generated images follow the terms of Google Flow and Magnific AI.
