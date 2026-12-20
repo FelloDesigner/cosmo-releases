@@ -27,7 +27,7 @@ Your keys and sign-ins are stored only on your own computer, in `%APPDATA%\Cosmo
 
 ## Installation (Windows 10 / 11, 64-bit)
 
-1. Open **[Releases](https://github.com/FelloDesigner/cosmo-releases/releases/latest)** and download **`Cosmo Thumbnail Generator Setup CTG ver.X.X.X.exe`**.
+1. Open **[Releases](https://github.com/FelloDesigner/cosmo-releases/releases/latest)** and download **`Cosmo.Thumbnail.Generator.Setup.CTG.ver.X.X.X.exe`**.
 2. Run the setup file. If Windows SmartScreen shows "Windows protected your PC", click **More info → Run anyway**. The app isn't code-signed yet.
 3. Follow the installer. It adds a Start-menu and desktop shortcut.
 4. Open **Cosmo Thumbnail Generator** and add your Gemini key in **Settings** (see above).
