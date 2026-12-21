@@ -1,0 +1,30 @@
+{
+  "version": "0.0.6",
+  "title": "CTG ver.0.0.6",
+  "page": "https://github.com/FelloDesigner/cosmo-releases/releases/tag/v0.0.6",
+  "major": [
+    "Reliable uploads in Google Flow and Magnific AI: Cosmo waits for each image to finish before generating."
+  ],
+  "minor": [
+    "Faster uploads (images resized to max 2048 px)",
+    "Mac: Cmd+A fix when clearing the prompt",
+    "Activity log in Settings"
+  ],
+  "assets": {
+    "win": {
+      "name": "Cosmo.Thumbnail.Generator.Setup.CTG.ver.0.0.6.exe",
+      "size": 124779429,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.0.6/Cosmo.Thumbnail.Generator.Setup.CTG.ver.0.0.6.exe"
+    },
+    "macArm64": {
+      "name": "Cosmo.Thumbnail.Generator.CTG.ver.0.0.6.mac-arm64.zip",
+      "size": 164845910,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.0.6/Cosmo.Thumbnail.Generator.CTG.ver.0.0.6.mac-arm64.zip"
+    },
+    "macX64": {
+      "name": "Cosmo.Thumbnail.Generator.CTG.ver.0.0.6.mac-x64.zip",
+      "size": 170799142,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.0.6/Cosmo.Thumbnail.Generator.CTG.ver.0.0.6.mac-x64.zip"
+    }
+  }
+}
