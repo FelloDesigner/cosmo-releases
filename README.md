@@ -4,17 +4,26 @@ Cosmo reads your video script, studies a reference YouTube thumbnail and your ho
 
 This repository holds the **installers** only. Download the latest version from **[Releases](https://github.com/FelloDesigner/cosmo-releases/releases/latest)**.
 
-## What's New in CTG ver.0.0.6
+## What's New in CTG ver.0.0.7
 
-**More reliable generating in Google Flow and Magnific AI.** Before, Cosmo didn't always wait long enough for the reference thumbnail and host photo to finish uploading, so runs failed again and again.
+### Major
+- **Automatic updates.** When Cosmo opens, it checks this page. If a new version is out, it shows **"New Version Available"** with **Download & Update Now**. On Windows and Mac it installs itself and reopens. From now on you won't need to download setups by hand.
+- **What's New popup** after every update, split into **Major** (features, sections, tabs, abilities) and **Minor** (bug fixes and polish).
+- **About tab** after Settings: supported platforms, developer (FelloDesigner), GitHub, current version, Buy me a Coffee, a What's New dropdown and the API-key note. Includes a **Check for updates** button.
+- **Magnific AI indicator** next to Google Flow in the top right. The generator in use lights up with "IN USE".
+- **App styles for the whole app:** Default, Neumorphism, Neubrutalism, Skeuomorphism, Flat, Liquid Glass, Claymorphism and Glassmorphism now restyle windows, buttons, tabs and Results cards.
+- **Roundness sliders** for Windows and Buttons, plus the Corner roundness slider for Results cards.
 
-- **Waits for every upload to really finish.** Images go up one at a time, and Cosmo moves on only when the site shows the finished picture with no "Uploading…" or spinner (up to 4 minutes per image in Flow, 3 in Magnific). The log shows "Still uploading…" while you wait.
-- **Checks before generating.** Before pressing Generate, Cosmo checks that both images are attached and fully loaded. In Flow it never uploads a second copy while the first is still uploading. In Magnific it stops before Generate if the images can't be confirmed, so no credits are spent.
-- **Faster uploads.** The copies sent to Flow and Magnific are resized to at most 2048 px (JPEG). Your original files and your downloads stay the same.
-- **Mac fix.** Clearing the prompt box now uses Cmd+A on a Mac.
-- **Activity log.** Settings → Saving → **Open log folder** shows step by step what Cosmo did in Flow and Magnific.
+### Minor
+- Results cards no longer overlap each other or the next moment header, and have more space between them.
+- Lighter download effect, so no more lag on Windows and Mac.
+- Selected buttons in Settings no longer stick out of their rounded box, and corners are less round by default.
 
----
+<details><summary>Earlier: CTG ver.0.0.6</summary>
+
+- Reliable uploads in Google Flow and Magnific AI: Cosmo waits for each image to finish before generating, and checks both images before Generate.
+- Faster uploads (copies resized to at most 2048 px), Mac Cmd+A fix, activity log in Settings.
+</details>
 
 ## ⚠️ Important: use your own keys and accounts
 
@@ -43,7 +52,7 @@ Your keys and sign-ins are stored only on your own computer, in `%APPDATA%\Cosmo
 4. Open **Cosmo Thumbnail Generator** and add your Gemini key in **Settings** (see above).
 5. **Google Chrome** (or Microsoft Edge) must be installed. Cosmo uses it for Google Flow and Magnific.
 
-**Updating:** install the new version over the old one. Your settings and sign-ins are kept. Starting with a later version, Cosmo will be able to update itself from this page.
+**Updating:** from CTG ver.0.0.7 on, Cosmo updates itself. When a new version is out, it shows "New Version Available" as soon as you open it. Click **Download & Update Now**. Your settings and sign-ins are kept.
 
 **Uninstalling:** Windows Settings → Apps → *Cosmo Thumbnail Generator* → Uninstall.
 
@@ -75,6 +84,7 @@ Your keys and sign-ins are stored only on your own computer, in `%APPDATA%\Cosmo
 
 | Version | Highlights |
 |---|---|
+| CTG ver.0.0.7 | Auto-update, What's New popup, About tab, Magnific indicator, app-wide styles, roundness sliders, results overlap fix, lighter download effect |
 | CTG ver.0.0.6 | Reliable uploads in Flow and Magnific (waits for each image, checks before Generate), faster uploads, Mac Cmd+A fix, activity log |
 | CTG ver.0.0.5 | Windows + Mac (Apple Silicon & Intel). Steps run strictly in order, 3 thumbnails per chosen moment, Flow (Nano Banana Pro / 3, 2K), Magnific (Nano Banana Pro / 3 / 2.1 / 2, Kling 4.0, 2K), Ideation tab, more fonts, animated backgrounds, window and card styles |
 
