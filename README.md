@@ -4,6 +4,16 @@ Cosmo reads your video script, studies a reference YouTube thumbnail and your ho
 
 This repository holds the **installers** only. Download the latest version from **[Releases](https://github.com/FelloDesigner/cosmo-releases/releases/latest)**.
 
+## What's New in CTG ver.0.0.6
+
+**More reliable generating in Google Flow and Magnific AI.** Before, Cosmo didn't always wait long enough for the reference thumbnail and host photo to finish uploading, so runs failed again and again.
+
+- **Waits for every upload to really finish.** Images go up one at a time, and Cosmo moves on only when the site shows the finished picture with no "Uploading…" or spinner (up to 4 minutes per image in Flow, 3 in Magnific). The log shows "Still uploading…" while you wait.
+- **Checks before generating.** Before pressing Generate, Cosmo checks that both images are attached and fully loaded. In Flow it never uploads a second copy while the first is still uploading. In Magnific it stops before Generate if the images can't be confirmed, so no credits are spent.
+- **Faster uploads.** The copies sent to Flow and Magnific are resized to at most 2048 px (JPEG). Your original files and your downloads stay the same.
+- **Mac fix.** Clearing the prompt box now uses Cmd+A on a Mac.
+- **Activity log.** Settings → Saving → **Open log folder** shows step by step what Cosmo did in Flow and Magnific.
+
 ---
 
 ## ⚠️ Important: use your own keys and accounts
@@ -65,6 +75,7 @@ Your keys and sign-ins are stored only on your own computer, in `%APPDATA%\Cosmo
 
 | Version | Highlights |
 |---|---|
+| CTG ver.0.0.6 | Reliable uploads in Flow and Magnific (waits for each image, checks before Generate), faster uploads, Mac Cmd+A fix, activity log |
 | CTG ver.0.0.5 | Windows + Mac (Apple Silicon & Intel). Steps run strictly in order, 3 thumbnails per chosen moment, Flow (Nano Banana Pro / 3, 2K), Magnific (Nano Banana Pro / 3 / 2.1 / 2, Kling 4.0, 2K), Ideation tab, more fonts, animated backgrounds, window and card styles |
 
 For personal use. Generated images follow the terms of Google Flow and Magnific AI.
