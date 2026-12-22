@@ -1,35 +1,41 @@
 {
-  "version": "0.0.7",
-  "title": "CTG ver.0.0.7",
-  "page": "https://github.com/FelloDesigner/cosmo-releases/releases/tag/v0.0.7",
+  "version": "0.1.0",
+  "title": "Cosmo v.0.1 Starlight",
+  "page": "https://github.com/FelloDesigner/cosmo-releases/releases/tag/v0.1.0",
   "major": [
-    "Automatic updates: Cosmo checks GitHub when it opens and offers \"Update Now\" when a new version is out, on both Windows and Mac.",
-    "What's New popup after every update, split into Major and Minor changes.",
-    "New About tab: supported platforms, developer, GitHub, version, Buy me a Coffee, What's New and an API-key note.",
-    "Magnific AI indicator next to Google Flow (top right) \u2014 the one in use lights up.",
-    "App styles: the 8 styles (Neumorphism, Neubrutalism, Skeuomorphism, Flat, Liquid Glass, Claymorphism, Glassmorphism, Default) now style the whole app, chosen with buttons in Settings.",
-    "New sliders for Button roundness and Window roundness."
+    "IG Post/Carousel Generator: give it a reference post or carousel and your topic, movie, script or slide texts. Cosmo studies the style, finds the images, designs every page live and saves PNG, JPG or an editable PSD.",
+    "Two generators side by side: YT Thumbnail Generator and IG Post/Carousel Generator, each with its own inner tabs.",
+    "Stock images and movie stills from TMDB, Pexels, Unsplash, Pixabay, Openverse and Wikimedia Commons. What no library has is made in Google Flow or Magnific.",
+    "Intro animation with Buddy when Cosmo opens.",
+    "Settings are now split into 7 sections, with a new Keyboard Shortcuts section where you add your own keys.",
+    "Accent colour picker, UI scale slider and a clearer App Interface Style. Button and Window styles work on top of it.",
+    "Progress on the Taskbar or Dock icon, and a “Done!” notification when Cosmo finishes in the background.",
+    "Hover any button to see what it does. Buddy keeps you company on empty pages."
   ],
   "minor": [
-    "More space between Results cards \u2014 they no longer overlap.",
-    "Lighter download effect \u2014 no more lag on Windows and Mac.",
-    "Selected buttons no longer stick out of their rounded box in Settings; corners are less round by default."
+    "Google Flow uploads: Cosmo now recognises the new image itself instead of searching for its name again and again.",
+    "Magnific: Cosmo opens the real Image Generator with the model picker and image upload, and checks the project, model and 2K before every image.",
+    "Glass strength, Button styles and Window styles now work on every window and button.",
+    "The shadow under Results cards is no longer cut off, and the Results page scrolls more smoothly.",
+    "Uploads up to 100 MB, with clear error messages and a Retry button.",
+    "Smoother change between tabs, and old update files are deleted automatically.",
+    "The API key note in About is corrected: Google Flow and Magnific only need a sign-in."
   ],
   "assets": {
     "win": {
-      "name": "Cosmo.Thumbnail.Generator.Setup.CTG.ver.0.0.7.exe",
-      "size": 124791905,
-      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.0.7/Cosmo.Thumbnail.Generator.Setup.CTG.ver.0.0.7.exe"
+      "name": "Cosmo.v.0.1.Starlight.Setup.exe",
+      "size": 124899661,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.1.0/Cosmo.v.0.1.Starlight.Setup.exe"
     },
     "macArm64": {
-      "name": "Cosmo.Thumbnail.Generator.CTG.ver.0.0.7.mac-arm64.zip",
-      "size": 164855177,
-      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.0.7/Cosmo.Thumbnail.Generator.CTG.ver.0.0.7.mac-arm64.zip"
+      "name": "Cosmo.v.0.1.Starlight.mac-arm64.zip",
+      "size": 165018002,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.1.0/Cosmo.v.0.1.Starlight.mac-arm64.zip"
     },
     "macX64": {
-      "name": "Cosmo.Thumbnail.Generator.CTG.ver.0.0.7.mac-x64.zip",
-      "size": 170808388,
-      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.0.7/Cosmo.Thumbnail.Generator.CTG.ver.0.0.7.mac-x64.zip"
+      "name": "Cosmo.v.0.1.Starlight.mac-x64.zip",
+      "size": 170971226,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.1.0/Cosmo.v.0.1.Starlight.mac-x64.zip"
     }
   }
 }
