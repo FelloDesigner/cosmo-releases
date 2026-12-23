@@ -1,41 +1,43 @@
 {
-  "version": "0.1.0",
-  "title": "Cosmo v.0.1 Starlight",
-  "page": "https://github.com/FelloDesigner/cosmo-releases/releases/tag/v0.1.0",
+  "version": "0.2.0",
+  "title": "Cosmo v.0.2 Nebula",
+  "page": "https://github.com/FelloDesigner/cosmo-releases/releases/tag/v0.2.0",
   "major": [
-    "IG Post/Carousel Generator: give it a reference post or carousel and your topic, movie, script or slide texts. Cosmo studies the style, finds the images, designs every page live and saves PNG, JPG or an editable PSD.",
-    "Two generators side by side: YT Thumbnail Generator and IG Post/Carousel Generator, each with its own inner tabs.",
-    "Stock images and movie stills from TMDB, Pexels, Unsplash, Pixabay, Openverse and Wikimedia Commons. What no library has is made in Google Flow or Magnific.",
-    "Intro animation with Buddy when Cosmo opens.",
-    "Settings are now split into 7 sections, with a new Keyboard Shortcuts section where you add your own keys.",
-    "Accent colour picker, UI scale slider and a clearer App Interface Style. Button and Window styles work on top of it.",
-    "Progress on the Taskbar or Dock icon, and a “Done!” notification when Cosmo finishes in the background.",
-    "Hover any button to see what it does. Buddy keeps you company on empty pages."
+    "Themes: 10 complete looks. Point at one to try it live, click to keep it. A theme changes colours, background, fonts, buttons, sounds and Buddy together.",
+    "Day and night: Cosmo can switch between two themes by himself at the times you choose.",
+    "Buddy has 10 new liveries, including a Christmas one, and 9 moods with their own movements.",
+    "IG Post/Carousel Generator now measures your reference and keeps its layout. Only the words, pictures and colours change, and every movie gets its own accent colour.",
+    "Idea/Prompt: tell Cosmo exactly what you want. Slide-by-slide text has one box for every slide, up to 20.",
+    "Design shows one live canvas for a post and one for every carousel page, all at the same time.",
+    "If a picture can’t be found, Cosmo asks you instead of using a wrong one. Upload several at once and Ideation decides where each one goes, or let AI make it for 0 credits and approve it first.",
+    "Library: every image you download, newest first. Images you don’t download are not stored.",
+    "New start page with Buddy, both generators and your latest downloads.",
+    "Every working step now counts from 0 to 100%."
   ],
   "minor": [
-    "Google Flow uploads: Cosmo now recognises the new image itself instead of searching for its name again and again.",
-    "Magnific: Cosmo opens the real Image Generator with the model picker and image upload, and checks the project, model and 2K before every image.",
-    "Glass strength, Button styles and Window styles now work on every window and button.",
-    "The shadow under Results cards is no longer cut off, and the Results page scrolls more smoothly.",
-    "Uploads up to 100 MB, with clear error messages and a Retry button.",
-    "Smoother change between tabs, and old update files are deleted automatically.",
-    "The API key note in About is corrected: Google Flow and Magnific only need a sign-in."
+    "Movie pictures come from the right movie and year. Wrong or unrelated images are refused.",
+    "In the Instagram generator, Magnific only uses models that are free on your plan. Cosmo checks that the cost is 0 before every image.",
+    "Results cards on the Instagram side have the shape of the canvas you chose.",
+    "“Your handle” and “Full script” are gone from the Instagram generator.",
+    "Text on Instagram designs has the size and position of the reference.",
+    "The top bar no longer gets wider than the window while Google Flow or Magnific is working.",
+    "Buddy no longer stands on the progress tags."
   ],
   "assets": {
     "win": {
-      "name": "Cosmo.v.0.1.Starlight.Setup.exe",
-      "size": 124899661,
-      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.1.0/Cosmo.v.0.1.Starlight.Setup.exe"
+      "name": "Cosmo.v.0.2.Nebula.Setup.exe",
+      "size": 126052769,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.2.0/Cosmo.v.0.2.Nebula.Setup.exe"
     },
     "macArm64": {
-      "name": "Cosmo.v.0.1.Starlight.mac-arm64.zip",
-      "size": 165018002,
-      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.1.0/Cosmo.v.0.1.Starlight.mac-arm64.zip"
+      "name": "Cosmo.v.0.2.Nebula.mac-arm64.zip",
+      "size": 166243880,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.2.0/Cosmo.v.0.2.Nebula.mac-arm64.zip"
     },
     "macX64": {
-      "name": "Cosmo.v.0.1.Starlight.mac-x64.zip",
-      "size": 170971226,
-      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.1.0/Cosmo.v.0.1.Starlight.mac-x64.zip"
+      "name": "Cosmo.v.0.2.Nebula.mac-x64.zip",
+      "size": 172197106,
+      "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.2.0/Cosmo.v.0.2.Nebula.mac-x64.zip"
     }
   }
 }
