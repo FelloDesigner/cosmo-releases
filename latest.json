@@ -15,6 +15,7 @@
     "Every working step now counts from 0 to 100%."
   ],
   "minor": [
+    "Gemini: Cosmo remembers which free model is used up, waits for a short limit, checks every answer and asks again when something is missing.",
     "Movie pictures come from the right movie and year. Wrong or unrelated images are refused.",
     "In the Instagram generator, Magnific only uses models that are free on your plan. Cosmo checks that the cost is 0 before every image.",
     "Results cards on the Instagram side have the shape of the canvas you chose.",
@@ -26,17 +27,17 @@
   "assets": {
     "win": {
       "name": "Cosmo.v.0.2.Nebula.Setup.exe",
-      "size": 126052769,
+      "size": 126065618,
       "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.2.0/Cosmo.v.0.2.Nebula.Setup.exe"
     },
     "macArm64": {
       "name": "Cosmo.v.0.2.Nebula.mac-arm64.zip",
-      "size": 166243880,
+      "size": 166251465,
       "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.2.0/Cosmo.v.0.2.Nebula.mac-arm64.zip"
     },
     "macX64": {
       "name": "Cosmo.v.0.2.Nebula.mac-x64.zip",
-      "size": 172197106,
+      "size": 172204686,
       "url": "https://github.com/FelloDesigner/cosmo-releases/releases/download/v0.2.0/Cosmo.v.0.2.Nebula.mac-x64.zip"
     }
   }

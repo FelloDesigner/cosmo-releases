@@ -19,6 +19,7 @@ This repository holds the **installers** only. Download the latest version from 
 - Every working step now counts from 0 to 100%.
 
 ### Minor: Bug Fixes
+- Gemini: Cosmo remembers which free model is used up, waits for a short limit, checks every answer and asks again when something is missing.
 - Movie pictures come from the right movie and year. Wrong or unrelated images are refused.
 - In the Instagram generator, Magnific only uses models that are free on your plan. Cosmo checks that the cost is 0 before every image.
 - Results cards on the Instagram side have the shape of the canvas you chose.
